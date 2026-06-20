@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplikasi Kasir Sederhana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- awal navigasi -->
+  <header class="navbar">
+    <h1>Aplikasi Hitung Belanja - Candra Anggriana</h1>
+  </header>
+  <!-- akhir navigasi -->
+
+  <main class="container">
+
+    <!-- awal form input -->
+    <section class="form-section">
+      <h2>Form Input Pembelian</h2>
+      <h2> Candra Anggriana - 231091750143 </h2>
+      <form id="formBelanja">
+        <div class="form-group">
+          <label for="namaPelanggan">Nama Pelanggan</label>
+          <input type="text" id="namaPelanggan" name="namaPelanggan">
+          <span class="error-message" id="errorNamaPelanggan"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="namaProduk">Nama Produk</label>
+          <input type="text" id="namaProduk" name="namaProduk">
+          <span class="error-message" id="errorNamaProduk"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="hargaProduk">Harga Produk</label>
+          <input type="text" id="hargaProduk" name="hargaProduk" placeholder="Contoh: 50.000" inputmode="numeric">
+          <span class="error-message" id="errorHargaProduk"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="jumlahPembelian">Jumlah Pembelian</label>
+          <input type="text" id="jumlahPembelian" name="jumlahPembelian" placeholder="Contoh: 3" inputmode="numeric">
+          <span class="error-message" id="errorJumlahPembelian"></span>
+        </div>
+
+        <!-- awal tombol aksi -->
+        <div class="button-group">
+          <button type="button" id="btnHitung">Hitung</button>
+          <button type="button" id="btnReset">Reset</button>
+        </div>
+        <!-- akhir tombol aksi -->
+      </form>
+    </section>
+    <!-- akhir form input -->
+
+    <!-- awal output hasil -->
+    <section class="output-section" id="outputSection">
+      <h2>Hasil Perhitungan</h2>
+      <div class="card" id="resultCard">
+        <p class="empty-state" id="emptyState">Belum ada data. Silakan isi form dan klik Hitung.</p>
+
+        <div class="card-content" id="cardContent" style="display:none;">
+          <div class="card-row">
+            <span class="label">Nama Pelanggan</span>
+            <span class="value" id="hasilNamaPelanggan">-</span>
+          </div>
+          <div class="card-row">
+            <span class="label">Nama Produk</span>
+            <span class="value" id="hasilNamaProduk">-</span>
+          </div>
+          <div class="card-row">
+            <span class="label">Total Belanja</span>
+            <span class="value" id="hasilTotalBelanja">-</span>
+          </div>
+          <div class="card-row">
+            <span class="label">Potongan</span>
+            <span class="value" id="hasilPotongan">-</span>
+          </div>
+          <div class="card-row total-row">
+            <span class="label">Total Bayar</span>
+            <span class="value" id="hasilTotalBayar">-</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- akhir output hasil -->
+
+  </main>
+
+  <!-- awal footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Tugas Mahasiswa - Aplikasi Hitung Belanja</p>
+  </footer>
+  <!-- akhir footer -->
+
+  <script src="script.js"></script>
+</body>
+</html>

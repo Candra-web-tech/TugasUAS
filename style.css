@@ -1,0 +1,191 @@
+/* awal reset & global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #2d2d2d;
+  line-height: 1.5;
+}
+/* akhir reset & global */
+
+/* awal navigasi */
+.navbar {
+  background-color: #00ff44;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.navbar h1 {
+  font-size: 24px;
+}
+/* akhir navigasi */
+
+/* awal layout container */
+.container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+/* akhir layout container */
+
+/* awal form input */
+.form-section {
+  background-color: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.form-section h2 {
+  margin-bottom: 16px;
+  font-size: 18px;
+  color: #2563eb;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.form-group input.input-error {
+  border-color: #e11d48;
+}
+
+.error-message {
+  display: block;
+  min-height: 16px;
+  color: #e11d48;
+  font-size: 12px;
+  margin-top: 4px;
+}
+/* akhir form input */
+
+/* awal tombol aksi */
+.button-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.button-group button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+#btnHitung {
+  background-color: #00ff4c;
+  color: #fff;
+}
+
+#btnReset {
+  background-color: #e5e7eb;
+  color: #2d2d2d;
+}
+
+.button-group button:hover {
+  opacity: 0.85;
+}
+/* akhir tombol aksi */
+
+/* awal output hasil */
+.output-section {
+  background-color: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.output-section h2 {
+  margin-bottom: 16px;
+  font-size: 18px;
+  color: #ef0707;
+}
+
+.empty-state {
+  color: #9ca3af;
+  font-size: 14px;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.card-row .label {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.card-row .value {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.total-row {
+  border-bottom: none;
+  margin-top: 6px;
+  padding-top: 14px;
+  border-top: 2px solid #25eb32;
+}
+
+.total-row .label,
+.total-row .value {
+  color: #25eb7b;
+  font-size: 16px;
+  font-weight: 700;
+}
+/* akhir output hasil */
+
+/* awal footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  color: #9ca3af;
+}
+/* akhir footer */
